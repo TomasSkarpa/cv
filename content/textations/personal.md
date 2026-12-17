@@ -28,8 +28,6 @@ Creator and maintainer of Flagged It (https://flaggedit.app/): learn geography t
 
 Also builds small educational game projects and everyday utility tools for fun.
 
-GitHub pinned repos include flagged-it and hermes-notes.
-
 ### Homelab & automation
 
 Docker, Ansible, Coolify, Home Assistant, custom Lovelace cards, and scripted workflows. Self-hosted apps on home hardware; Discord-linked AI assistants with scoped secrets for personal and work contexts. I treat personal infrastructure as a sandbox for orchestration and reliability patterns.

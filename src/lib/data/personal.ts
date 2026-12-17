@@ -30,7 +30,6 @@ export const personal = {
       title: 'Side projects & educational apps',
       body: 'Creator and maintainer of **Flagged It** (https://flaggedit.app/): learn geography through interactive country games. Flag guessing, hangman, facts, shape identification, and more. **Go backend, Svelte frontend**, GPL-3.0.',
       extra: 'Also builds small **educational game projects** and everyday utility tools for fun.',
-      note: 'GitHub pinned repos include flagged-it and hermes-notes.',
       flaggedItHref: '/projects/flagged-it',
       flaggedItUrl: 'https://flaggedit.app/',
     },

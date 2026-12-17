@@ -56,7 +56,6 @@
 				<CardContent class="space-y-3 text-sm text-foreground/90">
 					<p><EmphasisText text={personal.interests.sideProjects.body} /></p>
 					<p><EmphasisText text={personal.interests.sideProjects.extra} /></p>
-					<p class="text-muted-foreground"><EmphasisText text={personal.interests.sideProjects.note} /></p>
 					<Button href={personal.interests.sideProjects.flaggedItHref} variant="secondary" size="sm">
 						Flagged It
 					</Button>
